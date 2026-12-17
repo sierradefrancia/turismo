@@ -5,20 +5,26 @@ description: Un destino de montaña, pueblos históricos, rutas entre bosques y 
 permalink: /
 last_modified_at: 2026-12-17
 ---
-<section class="hero">
+<section class="hero hero-photo">
   <div class="hero-inner">
-    <div><p class="eyebrow">Sur de Salamanca · Castilla y León</p><h1>Tu próxima escapada, entre montañas y pueblos.</h1><p>Hay lugares que te invitan a bajar el ritmo. En la Sierra de Francia puedes despertar entre castaños, recorrer calles con siglos de historia y terminar el día saboreando la cocina serrana.</p><div class="hero-actions"><a class="button" href="{{ '/descubre/' | relative_url }}">Descubre la Sierra</a><a class="button secondary" href="{{ '/segun-tu-tiempo/' | relative_url }}">Organiza tu viaje</a></div></div>
-    <div class="hero-detail"><strong>Un destino, muchas maneras de vivirlo.</strong><p>Desde una primera escapada de fin de semana hasta una semana de caminos, pueblos y naturaleza. Tú eliges el ritmo.</p></div>
+    <div class="hero-copy"><p class="eyebrow">Sur de Salamanca · Castilla y León</p><h1>Tu próxima escapada, entre montañas y pueblos.</h1><p>En la Sierra de Francia puedes despertar entre castaños, recorrer calles con siglos de historia y terminar el día saboreando la cocina serrana.</p><div class="hero-actions"><a class="button" href="{{ '/descubre/' | relative_url }}">Descubre la Sierra</a><a class="button secondary" href="{{ '/segun-tu-tiempo/' | relative_url }}">Organiza tu viaje</a></div></div>
+    {% include foto.html id="pena" hero=true %}
   </div>
 </section>
-<section class="section"><h2>¿Qué te apetece hacer?</h2><p class="section-lead">No hace falta que lo tengas todo decidido. Empieza por aquello que te gusta y encuentra experiencias que merezcan tu tiempo.</p>
+<section class="section"><h2>Dos maneras de empezar a descubrirla</h2>
+  <div class="destination-grid">
+    <div class="destination">{% include foto.html id="alberca" %}<div class="destination-text"><h3><a href="{{ '/que-ver/pueblos/' | relative_url }}">Seis pueblos, siglos de historia</a></h3><p>La Alberca, Mogarraz, Miranda del Castañar y otros lugares donde se conserva una forma singular de habitar la montaña.</p><a class="textlink" href="{{ '/que-ver/pueblos/' | relative_url }}">Explora los pueblos históricos →</a></div></div>
+    <div class="destination">{% include foto.html id="batuecas" %}<div class="destination-text"><h3><a href="{{ '/que-ver/lugares/' | relative_url }}">Bosques, valles y horizontes</a></h3><p>Desde el paisaje recogido de Las Batuecas hasta los miradores de la Peña de Francia y los árboles veteranos de El Casarito.</p><a class="textlink" href="{{ '/que-ver/lugares/' | relative_url }}">Encuentra lugares singulares →</a></div></div>
+  </div>
+</section>
+<section class="section choice-section"><h2>¿Qué te apetece hacer?</h2>
   <div class="cards">
-    <a class="tile" href="{{ '/que-ver/' | relative_url }}"><h3>Pueblos con historia</h3><p>La Alberca, Mogarraz, Miranda del Castañar y otros lugares donde se conserva una forma singular de habitar la montaña.</p><span>Qué ver →</span></a>
-    <a class="tile" href="{{ '/rutas/' | relative_url }}"><h3>Caminos entre bosques</h3><p>Paseos cortos entre árboles veteranos o senderos donde el arte y la naturaleza se encuentran.</p><span>Elige tu ruta →</span></a>
+    <a class="tile" href="{{ '/rutas/' | relative_url }}"><h3>Caminar entre bosques</h3><p>Paseos cortos entre árboles veteranos o senderos donde el arte y la naturaleza se encuentran.</p><span>Elige tu ruta →</span></a>
     <a class="tile" href="{{ '/que-hacer/' | relative_url }}"><h3>Sabores y experiencias</h3><p>Gastronomía de la tierra, bodegas, memoria rural, fotografía y tiempo para observar.</p><span>Qué hacer →</span></a>
-    <a class="tile" href="{{ '/cuando-venir/' | relative_url }}"><h3>Cuatro estaciones</h3><p>El paisaje cambia con el agua, la luz, los frutos y la temperatura. Descubre qué propone cada época.</p><span>Cuándo venir →</span></a>
+    <a class="tile" href="{{ '/cuando-venir/' | relative_url }}"><h3>Cuatro estaciones</h3><p>El paisaje cambia con el agua, la luz, los frutos y la temperatura.</p><span>Cuándo venir →</span></a>
     <a class="tile" href="{{ '/segun-tu-tiempo/' | relative_url }}"><h3>Un viaje a tu medida</h3><p>Ideas para una mañana, un fin de semana o varios días sin convertir la estancia en una carrera.</p><span>Según tu tiempo →</span></a>
-    <a class="tile" href="{{ '/planifica-tu-visita/' | relative_url }}"><h3>Viaja con tranquilidad</h3><p>Consulta accesos, condiciones, servicios y alternativas antes de ponerte en camino.</p><span>Planifica tu visita →</span></a>
+    <a class="tile" href="{{ '/descubre/naturaleza-y-descanso/' | relative_url }}"><h3>Desconectar</h3><p>Descansa, escucha el bosque y contempla paisajes sin tener que llegar a ninguna meta.</p><span>Naturaleza y descanso →</span></a>
+    <a class="tile" href="{{ '/planifica-tu-visita/' | relative_url }}"><h3>Viaja con tranquilidad</h3><p>Consulta accesos, condiciones y alternativas antes de ponerte en camino.</p><span>Planifica tu visita →</span></a>
   </div>
 </section>
 <div class="feature"><section class="section"><div><h2>Si es tu primera vez</h2><p>Elige dos experiencias distintas: una de patrimonio y otra de naturaleza. Es una excelente manera de empezar a descubrir esta comarca.</p><a class="button" href="{{ '/segun-tu-tiempo/fin-de-semana/' | relative_url }}">Ideas para tu primera estancia</a></div><div><ul><li><strong>La Alberca y Mogarraz.</strong> Arquitectura serrana y memoria en sus calles.</li><li><strong>Peña de Francia.</strong> Montaña, santuario y un horizonte que cambia con el tiempo.</li><li><strong>El Casarito.</strong> Bosque, árboles veteranos y arte en piedra a pequeña escala.</li><li><strong>Las Batuecas.</strong> Un paisaje de valle y patrimonio religioso que merece visitarse con respeto.</li></ul></div></section></div>

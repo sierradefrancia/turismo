@@ -6,6 +6,7 @@ heading: "¿Y si tu próxima escapada fuera a la Sierra de Francia?"
 description: "Descubre un destino de montaña en el sur de Salamanca, con pueblos históricos, bosques, gastronomía y experiencias para todos los ritmos."
 lead: "No todos los viajes necesitan grandes distancias ni un programa repleto de visitas. Aquí el paisaje, la cultura y la vida cotidiana forman parte de una misma experiencia."
 permalink: /descubre/
+photo: pena
 last_modified_at: 2026-12-17
 ---
 

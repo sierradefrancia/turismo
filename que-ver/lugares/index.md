@@ -6,6 +6,7 @@ heading: "De la Peña de Francia a Las Batuecas: lugares que merecen su propio v
 description: "Selección de lugares singulares de la Sierra de Francia: Peña de Francia, Las Batuecas, El Casarito y Monsagro, con claves para disfrutar de cada visita."
 lead: "El horizonte de una cumbre, el silencio de un valle, los bosques y las huellas de antiguos mares. Cada lugar revela una faceta distinta de la Sierra."
 permalink: /que-ver/lugares/
+photo: batuecas
 last_modified_at: 2026-12-17
 ---
 

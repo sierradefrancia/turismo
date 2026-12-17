@@ -6,6 +6,7 @@ heading: "Seis pueblos históricos, seis formas de descubrir la Sierra de Franci
 description: "Guía de los seis conjuntos históricos de la Sierra de Francia, con sus diferencias, ideas de visita y combinaciones para varios días."
 lead: "Todos comparten una herencia serrana, pero ninguno es una copia de otro. Elige por aquello que te apetece descubrir y deja tiempo para apreciar sus diferencias."
 permalink: /que-ver/pueblos/
+photo: alberca
 last_modified_at: 2026-12-17
 ---
 

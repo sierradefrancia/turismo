@@ -1,0 +1,33 @@
+pena:
+  src: "/assets/img/pena-desde-cereceda.webp"
+  alt: "Silueta de la Peña de Francia y su santuario sobre el bosque, vistos desde Cereceda de la Sierra"
+  title: "La Peña de Francia desde Cereceda de la Sierra"
+  author: "Gato cereceda"
+  date: "2011-09-09"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_de_Francia_desde_Cereceda.jpg"
+  width: 1200
+  height: 605
+alberca:
+  src: "/assets/img/plaza-mayor-la-alberca.webp"
+  alt: "Plaza Mayor de La Alberca, con casas de entramado de madera y el crucero de piedra"
+  title: "Plaza Mayor de La Alberca"
+  author: "Luis Daniel Carbia Cabeza"
+  date: "2013-06-04"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0/"
+  source: "https://commons.wikimedia.org/wiki/File:La_Alberca_-_Plaza_Mayor.jpg"
+  width: 960
+  height: 720
+batuecas:
+  src: "/assets/img/valle-las-batuecas.webp"
+  alt: "Laderas boscosas y montañas que rodean el valle de Las Batuecas"
+  title: "Valle de Las Batuecas"
+  author: "Gelomadrid15"
+  date: "2015-11-17"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source: "https://commons.wikimedia.org/wiki/File:LAS_BATUECAS.jpg"
+  width: 1200
+  height: 900

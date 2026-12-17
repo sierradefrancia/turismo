@@ -34,6 +34,7 @@
   <main id="contenido" class="content">
     <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="{{ '/' | relative_url }}">Inicio</a> <span aria-hidden="true">/</span> {% if section_item and page.url != section_url %}<a href="{{ section_url | relative_url }}">{{ section_item.title | escape }}</a> <span aria-hidden="true">/</span> {% endif %}<span aria-current="page">{{ page.nav_title | default: page.title | escape }}</span></nav>
     <header class="page-intro"><h1>{{ page.heading | default: page.title | escape }}</h1><p>{{ page.lead | escape }}</p></header>
+    {% if page.photo %}<div class="article-photo">{% include foto.html id=page.photo %}</div>{% endif %}
     <article>{{ content }}</article>
     {% assign related = site.pages | sort: 'url' %}
     {% capture related_links %}{% for entry in related %}{% assign entry_section = entry.url | remove_first: '/' | split: '/' | first %}{% if entry_section == section_slug and entry.url != page.url and entry.url != section_url and entry.description %}<a href="{{ entry.url | relative_url }}">{{ entry.nav_title | default: entry.title | escape }} <span aria-hidden="true">→</span></a>{% endif %}{% endfor %}{% endcapture %}

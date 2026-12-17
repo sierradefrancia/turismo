@@ -1,0 +1,7 @@
+{% assign foto = site.data.fotografias[include.id] %}
+{% if foto %}
+<figure class="foto{% if include.hero %} foto-hero{% endif %}">
+  <img src="{{ foto.src | relative_url }}" alt="{{ foto.alt | escape }}" width="{{ foto.width }}" height="{{ foto.height }}" {% if include.hero %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+  <figcaption><span>{{ foto.title | escape }}</span><span class="foto-credito"><a href="{{ foto.source }}">{{ foto.author | escape }}</a> · <a href="{{ foto.license_url }}">{{ foto.license }}</a></span></figcaption>
+</figure>
+{% endif %}
