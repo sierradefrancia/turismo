@@ -11,6 +11,9 @@ last_modified_at: 2026-12-17
 
 ## Cómo llegar y moverse
 
+- [Cómo llegar desde distintos lugares, en coche, autobús o tren](/planifica-tu-visita/como-llegar/).
+- [Moverse por la Sierra y aparcar](/planifica-tu-visita/moverse-y-aparcar/).
+
 La Sierra de Francia se encuentra en el sur de la provincia de Salamanca. La red de carreteras comunica los núcleos históricos y los valles, pero los desplazamientos entre lugares pueden ser más lentos de lo que su distancia en línea recta sugiere.
 
 El vehículo privado permite organizar itinerarios dispersos con flexibilidad. Si dependes del transporte público, verifica antes de reservar dónde puedes llegar, en qué días y cómo regresar. No presupongas que todos los pueblos tienen las mismas frecuencias ni que existe conexión directa entre ellos.
