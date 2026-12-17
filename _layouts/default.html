@@ -11,7 +11,17 @@
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/portal.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portal-v2.css' | relative_url }}">
+  <style>
+    /* Protección de primer render, incluso si la hoja de estilos está en caché. */
+    img{max-width:100%;height:auto}
+    .foto{margin:0;min-width:0;max-width:100%}
+    .foto img{display:block;width:100%;max-width:100%;height:auto}
+    .hero-inner>*,.destination-grid>*{min-width:0}
+    .foto figcaption{overflow-wrap:anywhere}
+    @media(max-width:900px){.hero-photo .hero-inner{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:600px){.destination-grid{grid-template-columns:minmax(0,1fr)}}
+  </style>
   {% if page.url == '/' %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ '/' | absolute_url | jsonify }},"inLanguage":"es","description":{{ site.description | jsonify }}}</script>{% else %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ page.title | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":"es","isPartOf":{"@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ '/' | absolute_url | jsonify }}}}</script>{% endif %}
 </head>
 <body>
