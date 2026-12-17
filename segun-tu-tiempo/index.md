@@ -9,6 +9,10 @@ permalink: /segun-tu-tiempo/
 last_modified_at: 2026-12-17
 ---
 
+## Una propuesta para tu primera estancia
+
+[Dos días en la Sierra: itinerario de fin de semana y alternativas](/segun-tu-tiempo/fin-de-semana/).
+
 ## Si tienes una mañana o una tarde
 
 Escoge una sola experiencia central. En La Alberca o Mogarraz puedes recorrer el casco histórico con calma. Si prefieres naturaleza, el entorno de El Casarito permite dedicar ese tiempo a un paseo forestal. La Peña de Francia también puede ser una visita breve si vienes desde sus proximidades, siempre que el acceso esté abierto y la meteorología sea favorable.

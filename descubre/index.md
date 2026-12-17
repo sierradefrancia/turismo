@@ -9,6 +9,11 @@ permalink: /descubre/
 last_modified_at: 2026-12-17
 ---
 
+## Elige el tipo de escapada
+
+- [Escapadas rurales: ideas para parejas, familias y amigos](/descubre/escapadas-rurales/).
+- [Naturaleza y descanso: una estancia a otro ritmo](/descubre/naturaleza-y-descanso/).
+
 ## Una montaña que guarda muchos mundos
 
 Al sur de Salamanca, entre la Meseta y las tierras que descienden hacia Extremadura, la Sierra de Francia reúne paisajes muy distintos en un territorio relativamente próximo: cumbres abiertas, gargantas, robledales, castañares, huertas y viñas. No se trata únicamente de admirar una panorámica. Se trata de recorrer un lugar donde la forma del terreno, las estaciones y la historia explican buena parte de lo que encontrarás.
