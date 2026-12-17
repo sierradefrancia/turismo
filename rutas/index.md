@@ -9,6 +9,11 @@ permalink: /rutas/
 last_modified_at: 2026-12-17
 ---
 
+## Encuentra un recorrido a tu medida
+
+- [Paseos cortos](/rutas/paseos-cortos/): tres experiencias forestales para disfrutar sin prisas.
+- [Senderismo](/rutas/senderismo/): compara distancias y desniveles y prepara tu jornada de montaña.
+
 ## Para empezar: paseos breves
 
 | Recorrido | Referencia orientativa | Qué encontrarás |

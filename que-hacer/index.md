@@ -9,6 +9,11 @@ permalink: /que-hacer/
 last_modified_at: 2026-12-17
 ---
 
+## Elige tu experiencia
+
+- [Caminos de arte y naturaleza](/que-hacer/arte-y-naturaleza/): compara recorridos y descubre otras propuestas creativas.
+- [Saborea la Sierra](/que-hacer/gastronomia/): gastronomía, vinos y productos del territorio.
+
 ## Sentir el bosque
 
 Un paseo corto puede ser el plan principal de una mañana. Los castaños veteranos, las rocas cubiertas de musgo, la diversidad de árboles y los cambios de luz hacen que un mismo camino se disfrute de forma diferente según la época del año.
