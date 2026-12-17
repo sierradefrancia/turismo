@@ -1,0 +1,19 @@
+title: Turismo Sierra de Francia
+description: Ideas de escapadas, pueblos, naturaleza e itinerarios para descubrir la Sierra de Francia a tu ritmo.
+url: https://turismo.lasierradefrancia.es
+baseurl: ""
+lang: es
+timezone: Europe/Madrid
+markdown: kramdown
+launch_ready: false
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

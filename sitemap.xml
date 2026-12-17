@@ -1,0 +1,7 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% if site.launch_ready %}{% for p in site.pages %}{% if p.layout == 'default' and p.description %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc>{% if p.last_modified_at %}<lastmod>{{ p.last_modified_at | date: "%Y-%m-%d" }}</lastmod>{% endif %}</url>{% endif %}{% endfor %}{% endif %}
+</urlset>
