@@ -9,9 +9,12 @@ permalink: /segun-tu-tiempo/
 last_modified_at: 2026-12-17
 ---
 
-## Una propuesta para tu primera estancia
+## Elige la duración de tu estancia
 
-[Dos días en la Sierra: itinerario de fin de semana y alternativas](/segun-tu-tiempo/fin-de-semana/).
+- [Un día: tres maneras de conocer la Sierra](/segun-tu-tiempo/un-dia/).
+- [Dos días: itinerario de fin de semana y alternativas](/segun-tu-tiempo/fin-de-semana/).
+- [Tres días: combina montaña, pueblos y valles](/segun-tu-tiempo/tres-dias/).
+- [Una semana: descubre otros paisajes y reserva tiempo libre](/segun-tu-tiempo/una-semana/).
 
 ## Si tienes una mañana o una tarde
 

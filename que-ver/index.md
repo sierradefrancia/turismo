@@ -12,6 +12,7 @@ last_modified_at: 2026-12-17
 ## Guías para elegir destino
 
 - [Los seis pueblos históricos, en detalle](/que-ver/pueblos/).
+- [Organiza las visitas por zonas](/que-ver/zonas/).
 - [Peña de Francia, Las Batuecas, El Casarito y Monsagro](/que-ver/lugares/).
 
 ## Los pueblos que cuentan la historia de la Sierra
